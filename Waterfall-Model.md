@@ -51,6 +51,3 @@ Here's a breakdown of the phases in the Waterfall Model:
 - **Assumes clear requirements**: It assumes that all requirements can be clearly understood and documented upfront, which may not be the case in many real-world projects.
 
 The Waterfall model is often compared to more flexible methodologies like Agile, which embrace iterative development and adaptability throughout the project lifecycle.
-
-<html><body>
-<!--StartFragment--><html><head></head><body><p>Here’s a <strong>concise English summary</strong> of your text on <strong>Agile Principles and VUCA</strong>:</p>
