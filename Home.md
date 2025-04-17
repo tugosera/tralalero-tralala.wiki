@@ -253,7 +253,6 @@ Embraces change | Resists late-stage changes
 </li>
 </ul>
 <hr>
-<p>Let me know if you want this in slide form or a visual summary!</p></body></html><!--EndFragment-->
 </body>
 </html>
 
