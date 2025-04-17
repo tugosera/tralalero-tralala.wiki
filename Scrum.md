@@ -1,4 +1,3 @@
-<h1> Scrum</h1>
 Scrum is a popular agile framework used to manage and complete complex projects, primarily in software development, though it can be applied in other fields as well. It focuses on delivering small, incremental improvements in a project over a series of cycles called **sprints**. Scrum is based on the principles of transparency, inspection, and adaptation.
 
 Here are the key components of Scrum:
