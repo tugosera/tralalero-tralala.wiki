@@ -1,143 +1,142 @@
+
 <html><body>
 <hr>
-<h2>📘 Конспект: Lean (Бережливое мышление / Lean Software Development)</h2>
-<h3>1. Что такое Lean?</h3>
-<p>Lean — это управленческая философия и набор практик, направленных на <strong>максимизацию ценности для клиента</strong> при <strong>устранении всех видов потерь</strong>.<br>
-Метод возник в производстве (Toyota Production System), затем был адаптирован для разработки ПО как <strong>Lean Software Development</strong>.</p>
+<h2>📘 Summary: Lean (Lean Thinking / Lean Software Development)</h2>
+<h3>1. What is Lean?</h3>
+<p>Lean is a management philosophy and a set of practices aimed at <strong>maximizing customer value</strong> while <strong>eliminating all forms of waste</strong>.<br>
+The method originated in manufacturing (Toyota Production System) and was later adapted for software development as <strong>Lean Software Development</strong>.</p>
 <hr>
-<h3>2. Цель Lean</h3>
+<h3>2. The Goal of Lean</h3>
 <ul>
 <li>
-<p>Поставлять ценность клиенту быстро и эффективно.</p>
+<p>Deliver value to the customer quickly and efficiently.</p>
 </li>
 <li>
-<p>Исключить действия, не приносящие пользы (потери).</p>
+<p>Eliminate non-value-adding activities (waste).</p>
 </li>
 <li>
-<p>Непрерывно улучшать поток создания ценности (value stream).</p>
+<p>Continuously improve the value stream.</p>
 </li>
 </ul>
 <hr>
-<h3>3. Принципы Lean (в ИТ, по Mary и Tom Poppendieck)</h3>
+<h3>3. Lean Principles (in IT, by Mary and Tom Poppendieck)</h3>
 <ol>
 <li>
-<p><strong>Устраняй потери</strong> — избегай действий, не создающих ценность.</p>
+<p><strong>Eliminate waste</strong> — avoid activities that do not create value.</p>
 </li>
 <li>
-<p><strong>Усиливай обучение</strong> — используй обратную связь, итерации, эксперименты.</p>
+<p><strong>Amplify learning</strong> — use feedback, iterations, and experiments.</p>
 </li>
 <li>
-<p><strong>Принимай решения как можно позже</strong> — оставляй гибкость для лучших решений.</p>
+<p><strong>Defer decisions</strong> — maintain flexibility for better choices later.</p>
 </li>
 <li>
-<p><strong>Доставляй как можно быстрее</strong> — скорость снижает риски и увеличивает ценность.</p>
+<p><strong>Deliver as fast as possible</strong> — speed reduces risk and increases value.</p>
 </li>
 <li>
-<p><strong>Полномочия команде</strong> — сотрудники сами находят оптимальные решения.</p>
+<p><strong>Empower the team</strong> — people find optimal solutions themselves.</p>
 </li>
 <li>
-<p><strong>Качество встроено с самого начала</strong> — автоматизация, тесты, CI/CD.</p>
+<p><strong>Build quality in</strong> — automation, testing, CI/CD from the start.</p>
 </li>
 <li>
-<p><strong>Оптимизируй всю систему, а не отдельные этапы</strong>.</p>
+<p><strong>Optimize the whole</strong> — focus on the entire system, not just parts.</p>
 </li>
 </ol>
 <hr>
-<h3>4. 7 видов потерь (wastes) в Lean для ИТ</h3>
+<h3>4. 7 Types of Waste in Lean for IT</h3>
 <ol>
 <li>
-<p><strong>Overproduction (перепроизводство)</strong> — код, не нужный клиенту.</p>
+<p><strong>Overproduction</strong> — code the customer doesn't need.</p>
 </li>
 <li>
-<p><strong>Waiting (ожидание)</strong> — простаивание из-за внешних зависимостей.</p>
+<p><strong>Waiting</strong> — delays due to external dependencies.</p>
 </li>
 <li>
-<p><strong>Transportation (транспортировка)</strong> — лишние передвижения данных или задач.</p>
+<p><strong>Transportation</strong> — unnecessary movement of data or tasks.</p>
 </li>
 <li>
-<p><strong>Overprocessing (избыточная обработка)</strong> — излишняя сложность решения.</p>
+<p><strong>Overprocessing</strong> — overly complex solutions.</p>
 </li>
 <li>
-<p><strong>Inventory (запасы)</strong> — неиспользуемый или незавершённый функционал.</p>
+<p><strong>Inventory</strong> — unused or unfinished features.</p>
 </li>
 <li>
-<p><strong>Motion (лишние действия)</strong> — частое переключение между задачами.</p>
+<p><strong>Motion</strong> — frequent context switching.</p>
 </li>
 <li>
-<p><strong>Defects (дефекты)</strong> — баги, исправления, переделки.</p>
+<p><strong>Defects</strong> — bugs, fixes, rework.</p>
 </li>
 </ol>
 <hr>
-<h3>5. Основные инструменты Lean</h3>
+<h3>5. Key Lean Tools</h3>
 <ul>
 <li>
-<p><strong>Value Stream Mapping</strong> — визуализация процесса поставки ценности.</p>
+<p><strong>Value Stream Mapping</strong> — visualizing the value delivery process.</p>
 </li>
 <li>
-<p><strong>Kaizen</strong> — постоянные улучшения шаг за шагом.</p>
+<p><strong>Kaizen</strong> — continuous step-by-step improvement.</p>
 </li>
 <li>
-<p><strong>Pull-система</strong> — работа запускается по фактическому спросу.</p>
+<p><strong>Pull System</strong> — work starts based on actual demand.</p>
 </li>
 <li>
-<p><strong>Just-In-Time (JIT)</strong> — поставка по мере необходимости, не заранее.</p>
+<p><strong>Just-In-Time (JIT)</strong> — delivery only when needed, not in advance.</p>
 </li>
 <li>
-<p><strong>WIP Limits</strong> — ограничение количества одновременно выполняемых задач.</p>
+<p><strong>WIP Limits</strong> — limit the number of tasks in progress.</p>
 </li>
 <li>
-<p><strong>Kanban-доски</strong> — визуализация рабочего процесса.</p>
+<p><strong>Kanban Boards</strong> — visualize the workflow.</p>
 </li>
 </ul>
 <hr>
-<h3>6. Применение Lean в ИТ</h3>
+<h3>6. Applying Lean in IT</h3>
 <ul>
 <li>
-<p>Используется в Agile, DevOps, стартапах и поддержке.</p>
+<p>Used in Agile, DevOps, startups, and support teams.</p>
 </li>
 <li>
-<p>Является основой подхода <strong>Lean Startup</strong>.</p>
+<p>Forms the basis of the <strong>Lean Startup</strong> approach.</p>
 </li>
 <li>
-<p>Часто комбинируется с <strong>Scrum</strong> или <strong>Kanban</strong>.</p>
+<p>Often combined with <strong>Scrum</strong> or <strong>Kanban</strong>.</p>
 </li>
 <li>
-<p>Помогает быстро проверять гипотезы и уменьшать технический долг.</p>
+<p>Helps quickly test hypotheses and reduce technical debt.</p>
 </li>
 <li>
-<p>Повышает качество и скорость разработки.</p>
+<p>Improves development quality and speed.</p>
 </li>
 </ul>
 <hr>
-<h3>7. Lean vs другие подходы</h3>
+<h3>7. Lean vs Other Approaches</h3>
 
-Подход | Основной фокус | Тип управления | Подходит для
--- | -- | -- | --
-Lean | Поток ценности, устранение потерь | Ограничения по потоку | Непрерывная разработка, зрелые команды
-Scrum | Итерации и обратная связь | Спринты | Продуктовые команды
-Kanban | Оптимизация процесса | Поток задач | Поддержка, DevOps
-Waterfall | Этапы и документация | Последовательный план | Формальные проекты
-
+Approach | Main Focus | Management Style | Best Suited For  
+-- | -- | -- | --  
+Lean | Value stream, waste elimination | Flow-based constraints | Continuous development, mature teams  
+Scrum | Iterations and feedback | Sprints | Product teams  
+Kanban | Process optimization | Task flow | Support, DevOps  
+Waterfall | Phases and documentation | Sequential planning | Formal projects  
 
 <hr>
-<h3>12. Когда применять Lean?</h3>
+<h3>12. When to Apply Lean?</h3>
 <ul>
 <li>
-<p>Если цель — <strong>оптимизировать процесс поставки ценности</strong>.</p>
+<p>When the goal is to <strong>optimize the value delivery process</strong>.</p>
 </li>
 <li>
-<p>При наличии <strong>множества мелких задач и изменений</strong>.</p>
+<p>When handling <strong>many small tasks and changes</strong>.</p>
 </li>
 <li>
-<p>В поддержке и DevOps.</p>
+<p>In support and DevOps environments.</p>
 </li>
 <li>
-<p>В продуктах с <strong>быстро меняющимися требованиями</strong>.</p>
+<p>In products with <strong>rapidly changing requirements</strong>.</p>
 </li>
 <li>
-<p>В командах, способных к самоорганизации и постоянному улучшению.</p>
+<p>In teams capable of self-organization and continuous improvement.</p>
 </li>
 </ul>
 <hr>
-</body>
-</html>
+</body></html>
