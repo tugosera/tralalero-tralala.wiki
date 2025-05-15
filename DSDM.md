@@ -1,211 +1,211 @@
-<html><body>
-
+<html>
+<body>
 <hr>
-<h2>📘 Конспект: DSDM (Dynamic Systems Development Method)</h2>
-<h3>1. Что такое DSDM?</h3>
-<p>DSDM — это гибкая методология разработки программного обеспечения, нацеленная на быструю и эффективную поставку продукта при фиксированных сроках и ресурсах. Возникла в 1994 году как альтернатива традиционным водопадным подходам. Является одной из первых Agile-методологий. Современная версия известна как AgilePM.</p>
+<h2>📘 Summary: DSDM (Dynamic Systems Development Method)</h2>
+<h3>1. What is DSDM?</h3>
+<p>DSDM is an agile software development methodology focused on fast and efficient product delivery within <strong>fixed time and resources</strong>. It originated in 1994 as an alternative to traditional waterfall approaches and is one of the first Agile methods. Its modern version is known as <strong>AgilePM</strong>.</p>
 <hr>
-<h3>2. Цель DSDM</h3>
+<h3>2. Objectives of DSDM</h3>
 <ul>
 <li>
-<p>Разрабатывать качественные информационные системы в срок и в рамках бюджета.</p>
+<p>Deliver high-quality systems <strong>on time and within budget</strong></p>
 </li>
 <li>
-<p>Обеспечить соответствие продукта бизнес-целям.</p>
+<p>Ensure the solution meets <strong>business objectives</strong></p>
 </li>
 <li>
-<p>Установить постоянную обратную связь с заказчиком.</p>
+<p>Maintain <strong>constant user involvement and feedback</strong></p>
 </li>
 <li>
-<p>Управлять изменениями путём регулирования объёма, а не времени или ресурсов.</p>
+<p>Manage change by controlling <strong>scope</strong> rather than time or resources</p>
 </li>
 </ul>
 <hr>
-<h3>3. Принципы DSDM (8 штук)</h3>
+<h3>3. DSDM Principles (8)</h3>
 <ol>
 <li>
-<p>Фокус на бизнес-ценности.</p>
+<p>Focus on business value</p>
 </li>
 <li>
-<p>Активное вовлечение пользователей.</p>
+<p>Active user involvement</p>
 </li>
 <li>
-<p>Возможность итераций и постепенных улучшений.</p>
+<p>Iterative development and incremental refinement</p>
 </li>
 <li>
-<p>Быстрая и частая поставка работающего ПО.</p>
+<p>Frequent delivery of working software</p>
 </li>
 <li>
-<p>Сотрудничество — ключ к успеху.</p>
+<p>Collaboration is key</p>
 </li>
 <li>
-<p>Качество — встроенное требование.</p>
+<p>Quality is built-in</p>
 </li>
 <li>
-<p>Контроль по времени и ресурсам, а не по объёму.</p>
+<p>Time and resources are fixed – scope is variable</p>
 </li>
 <li>
-<p>Чёткая и постоянная коммуникация.</p>
+<p>Clear and continuous communication</p>
 </li>
 </ol>
 <hr>
-<h3>4. Приоритизация требований — MoSCoW</h3>
+<h3>4. Requirements Prioritization — MoSCoW</h3>
 <ul>
 <li>
-<p><strong>Must have</strong> — обязательно (без этого система не работает).</p>
+<p><strong>Must have</strong> – essential; the system cannot operate without it</p>
 </li>
 <li>
-<p><strong>Should have</strong> — желательно (важно, но можно обойтись).</p>
+<p><strong>Should have</strong> – important but not critical</p>
 </li>
 <li>
-<p><strong>Could have</strong> — опционально (приятно, но не критично).</p>
+<p><strong>Could have</strong> – desirable but optional</p>
 </li>
 <li>
-<p><strong>Won’t have this time</strong> — не будет включено в эту итерацию.</p>
+<p><strong>Won’t have this time</strong> – excluded from the current iteration</p>
 </li>
 </ul>
 <hr>
-<h3>5. Ключевые элементы DSDM</h3>
+<h3>5. Key Elements of DSDM</h3>
 <ul>
 <li>
-<p><strong>Timeboxing</strong> — работа проводится в чётко ограниченных временных блоках (обычно 2–4 недели).</p>
+<p><strong>Timeboxing</strong> – work is done in fixed-length blocks (typically 2–4 weeks)</p>
 </li>
 <li>
-<p><strong>Фиксированные ресурсы и сроки</strong> — можно менять объём, но не время или команду.</p>
+<p><strong>Fixed time and resources</strong> – only scope can vary</p>
 </li>
 <li>
-<p><strong>Инкрементальная разработка</strong> — продукт создаётся и внедряется по частям.</p>
+<p><strong>Incremental development</strong> – product is delivered in parts</p>
 </li>
 <li>
-<p><strong>Раннее и постоянное прототипирование</strong> — для визуализации и проверки идей.</p>
+<p><strong>Early and continuous prototyping</strong> – for idea validation</p>
 </li>
 <li>
-<p><strong>Плотная коммуникация</strong> — между командой, заказчиком и пользователями.</p>
+<p><strong>Close communication</strong> – between team, users, and stakeholders</p>
 </li>
 </ul>
 <hr>
-<h3>6. Жизненный цикл проекта в DSDM</h3>
+<h3>6. DSDM Project Lifecycle</h3>
 <ol>
 <li>
-<p><strong>Pre-project</strong> — оценка целесообразности проекта.</p>
+<p><strong>Pre-project</strong> – assess project feasibility</p>
 </li>
 <li>
-<p><strong>Feasibility Study</strong> — быстрая проверка выполнимости (технической и бизнесовой).</p>
+<p><strong>Feasibility Study</strong> – check technical and business viability</p>
 </li>
 <li>
-<p><strong>Business Study</strong> — анализ бизнес-потребностей, создание бизнес-модели.</p>
+<p><strong>Business Study</strong> – analyze business needs and build a model</p>
 </li>
 <li>
-<p><strong>Functional Model Iteration</strong> — разработка функциональных прототипов.</p>
+<p><strong>Functional Model Iteration</strong> – build functional prototypes</p>
 </li>
 <li>
-<p><strong>Design and Build Iteration</strong> — реализация и доработка решений.</p>
+<p><strong>Design and Build Iteration</strong> – develop and refine solutions</p>
 </li>
 <li>
-<p><strong>Implementation</strong> — внедрение, обучение пользователей, передача системы.</p>
+<p><strong>Implementation</strong> – deployment, training, and delivery</p>
 </li>
 <li>
-<p><strong>Post-project</strong> — поддержка, анализ результатов и выводы.</p>
+<p><strong>Post-project</strong> – support, evaluation, and lessons learned</p>
 </li>
 </ol>
 <hr>
-<h3>7. Основные роли в DSDM</h3>
+<h3>7. Key Roles in DSDM</h3>
 <ul>
 <li>
-<p><strong>Business Sponsor</strong> — финансирует проект и отвечает за стратегию.</p>
+<p><strong>Business Sponsor</strong> – funds the project and defines strategy</p>
 </li>
 <li>
-<p><strong>Business Visionary</strong> — формирует бизнес-видение и определяет приоритеты.</p>
+<p><strong>Business Visionary</strong> – sets business vision and priorities</p>
 </li>
 <li>
-<p><strong>Technical Coordinator</strong> — проектирует архитектуру системы.</p>
+<p><strong>Technical Coordinator</strong> – oversees system architecture</p>
 </li>
 <li>
-<p><strong>Project Manager</strong> — управляет проектом, контролирует сроки и бюджет.</p>
+<p><strong>Project Manager</strong> – manages timelines and budget</p>
 </li>
 <li>
-<p><strong>Team Leader</strong> — организует работу команды.</p>
+<p><strong>Team Leader</strong> – organizes team efforts</p>
 </li>
 <li>
-<p><strong>Business Analyst</strong> — уточняет и описывает требования.</p>
+<p><strong>Business Analyst</strong> – clarifies and documents requirements</p>
 </li>
 <li>
-<p><strong>Solution Developer</strong> — пишет код, реализует функциональность.</p>
+<p><strong>Solution Developer</strong> – implements functionality</p>
 </li>
 <li>
-<p><strong>Solution Tester</strong> — проверяет качество и соответствие требованиям.</p>
+<p><strong>Solution Tester</strong> – ensures quality and conformance</p>
 </li>
 </ul>
 <hr>
-<h3>8. Преимущества DSDM</h3>
+<h3>8. Advantages of DSDM</h3>
 <ul>
 <li>
-<p>Фокус на бизнес-ценности и результат.</p>
+<p>Strong focus on <strong>business value and results</strong></p>
 </li>
 <li>
-<p>Чёткое управление сроками и бюджетом.</p>
+<p><strong>Strict control</strong> over time and budget</p>
 </li>
 <li>
-<p>Быстрая поставка работающего ПО.</p>
+<p><strong>Fast delivery</strong> of working solutions</p>
 </li>
 <li>
-<p>Поддержка постоянной обратной связи.</p>
+<p>Continuous <strong>customer feedback loop</strong></p>
 </li>
 <li>
-<p>Совместимость с Agile Manifesto (DSDM — один из основателей).</p>
+<p>Aligned with the <strong>Agile Manifesto</strong> (DSDM is a founding member)</p>
 </li>
 </ul>
 <hr>
-<h3>9. Недостатки DSDM</h3>
+<h3>9. Disadvantages of DSDM</h3>
 <ul>
 <li>
-<p>Требуется высокая вовлечённость заказчика на протяжении всего проекта.</p>
+<p>Requires <strong>high client involvement</strong> throughout the project</p>
 </li>
 <li>
-<p>Команде нужно обладать зрелостью и самодисциплиной.</p>
+<p>Teams must be <strong>disciplined and mature</strong></p>
 </li>
 <li>
-<p>Модель не подходит для исследовательских или креативных проектов с высокой неопределённостью.</p>
+<p>Not ideal for <strong>research-heavy or highly creative</strong> projects</p>
 </li>
 </ul>
 <hr>
-<h3>10. Сравнение DSDM с другими методологиями</h3>
+<h3>10. Comparison with Other Methodologies</h3>
 
-Методология | Управление объёмом | Гибкость | Планирование | Подходит для
+Methodology | Scope Control | Flexibility | Planning | Suitable For
 -- | -- | -- | -- | --
-DSDM | Регулируется через MoSCoW | Средняя | Подробное | Средние и крупные проекты с фиксированными сроками
-Scrum | Итеративно по спринтам | Высокая | Лёгкое | Гибкие продуктовые команды
-Kanban | Постоянный поток | Очень высокая | Почти нет | Техподдержка, DevOps
-Waterfall | Жёстко фиксированный | Низкая | Жёсткое | Строительство, госзаказы
+DSDM | MoSCoW prioritization | Medium | Detailed | Medium/large fixed-time projects
+Scrum | Sprint-based | High | Lightweight | Agile product teams
+Kanban | Continuous flow | Very high | Minimal | DevOps, support
+Waterfall | Fixed scope | Low | Strict | Construction, government contracts
 
 
 <hr>
-<h3>11. DSDM и Agile</h3>
+<h3>11. DSDM and Agile</h3>
 <ul>
 <li>
-<p>DSDM — участник Agile Manifesto (2001).</p>
+<p>DSDM is a <strong>signatory of the Agile Manifesto (2001)</strong></p>
 </li>
 <li>
-<p>Современная версия называется <strong>AgilePM</strong> (сертифицированная методика от APMG).</p>
+<p>The modern certified version is called <strong>AgilePM</strong> (by APMG)</p>
 </li>
 <li>
-<p>Применяется в банках, телеком-компаниях, госсекторе, особенно в Великобритании и ЕС.</p>
+<p>Commonly used in <strong>banking, telecom, and government sectors</strong>, especially in the UK and EU</p>
 </li>
 </ul>
 <hr>
-<h3>12. Инструменты и практики</h3>
+<h3>12. Tools and Practices</h3>
 <ul>
 <li>
-<p><strong>JIRA / Azure DevOps</strong> — планирование итераций и Timeboxing.</p>
+<p><strong>JIRA / Azure DevOps</strong> – iteration planning and timeboxing</p>
 </li>
 <li>
-<p><strong>MoSCoW Templates</strong> — шаблоны для приоритизации требований.</p>
+<p><strong>MoSCoW Templates</strong> – requirement prioritization</p>
 </li>
 <li>
-<p><strong>Draw.io / Lucidchart / BPMN</strong> — визуализация процессов и моделей.</p>
+<p><strong>Draw.io / Lucidchart / BPMN</strong> – process and model visualization</p>
 </li>
 <li>
-<p><strong>CI/CD</strong> — автоматическая интеграция и поставка версий продукта.</p>
+<p><strong>CI/CD</strong> – automated builds and product delivery</p>
 </li>
 </ul>
 <hr>
